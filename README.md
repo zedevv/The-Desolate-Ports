@@ -37,7 +37,7 @@ gstorex.js: (modified to work in HTML5 exports)
 If you have a game you want to export to a HTML5 Runtime or build one in it whilst not being able to have gstorex exported in it, I have you covered.  
 Download `gstorex.js` in the `tools` folder in main, then locate `Clickteam Fusion 2.5\Data\Runtime\Html5` and drop it inside the Html5 folder as seen in the image below  
 <img width="552" height="43" alt="image" src="https://github.com/user-attachments/assets/e851e911-bc2f-40cd-9181-172b469ec59a" />  
-Make sure to dump your .mfa in the image checker beforehand so there is no image handling crashes then downloaded the fixed .mfa like in the image below.  
+Make sure to dump your .mfa in the image checker beforehand so there is no image handling crashes then download the fixed .mfa like in the image below.  
 <img width="517" height="384" alt="image" src="https://github.com/user-attachments/assets/0e83dd54-5f97-4132-80c6-3cd2682d6666" />
 
 ## Building and running locally
