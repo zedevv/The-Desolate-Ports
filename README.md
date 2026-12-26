@@ -1,5 +1,3 @@
-<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/fc499e49-2bec-42e6-9041-ce0b97235ea7" />  
-  
 # The Desolate Hope and Room HTML5 Ports
 Webports of TDR & TDH respectively.
 
