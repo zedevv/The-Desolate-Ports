@@ -23,7 +23,8 @@ I've also made a fresh Javascript file named `desolatetweaker.js` to help both a
 
 ## Tools  
 All the tools and utils I've made specifically able to do this will be listed in the `tools` folder in `main`.  
-`patch_runtime.py`: This is a python script I've used to block Clickteam Fusion 2.5 from overwriting `Runtime.js` (by making a backup `Runtime.js.bak` to circumvent overwriting)  
+`patch_runtime.py`: This is a python script I've used to block Clickteam Fusion 2.5 from overwriting `Runtime.js` (by making a backup `Runtime.js.bak` to circumvent overwriting) 
+To run this, go to the address bar in the `src` folder where `Runtime.js` is and `patch_runtime.py`, type in cmd then a command prompt window should pop up, then type in `python patch_runtime.py src/Runtime.js` to patch it and stop overwriting (a .bak should appear)  
 .MFA Image dumper: (patching images that were slightly screwed up after repair will be your job. I will not be making a tool for that.)  
 gstorex.js: (modified to work in HTML5 exports)
 
