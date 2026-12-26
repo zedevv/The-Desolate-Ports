@@ -36,10 +36,19 @@ gstorex.js: (modified to work in HTML5 exports)
 
 If you have a game you want to export to a HTML5 Runtime or build one in it whilst not being able to have gstorex exported in it, I have you covered.  
 Download `gstorex.js` in the `tools` folder in main, then locate `Clickteam Fusion 2.5\Data\Runtime\Html5` and drop it inside the Html5 folder as seen in the image below  
+  
 <img width="552" height="43" alt="image" src="https://github.com/user-attachments/assets/e851e911-bc2f-40cd-9181-172b469ec59a" />  
+  
 Make sure to dump your .mfa in the image checker beforehand so there is no image handling crashes then download the fixed .mfa like in the image below.  
+  
 <img width="517" height="384" alt="image" src="https://github.com/user-attachments/assets/0e83dd54-5f97-4132-80c6-3cd2682d6666" />  
-Also make sure to install Java and setup the export in the Preferences tab in Clickteam fusion (locating JDK, Closure Compiler, etc)
+  
+Also make sure to right click on the Application and press Preferences and set up all the other stuff (JDK Directory pathname, CC pathname, etc)  
+  
+<img width="351" height="310" alt="image" src="https://github.com/user-attachments/assets/3807ce75-dda2-4659-b5e3-55a8d8a9501a" />
+
+  
+<img width="617" height="464" alt="image" src="https://github.com/user-attachments/assets/b178e2b3-a299-4fa9-af23-9800c07c0b40" />  
   
 ## Building and running locally
 
@@ -49,7 +58,7 @@ MFA-Image-Checker
 gstorex.js put in the right folder  
 [Python 3.15.3](https://www.python.org/downloads/release/python-3153/) (Or any newer versions)
   
-1. Locate Clickteam Fusion 2.5 in Steam and press Play  
+1. Locate Clickteam Fusion 2.5 in Steam and press Launch  
 2. Find your project/.mfa file from beforehand and put it in the image checker (if you have any images needing to be fixed, if you are starting from scratch you will not have to do this probably)
 <img width="331" height="410" alt="image" src="https://github.com/user-attachments/assets/02d8bcf8-0ab1-44d8-bf2b-c9c958a64541" />
   
