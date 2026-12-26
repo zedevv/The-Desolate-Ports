@@ -5,8 +5,10 @@ Webports of TDR & TDH respectively.
 
 ## Listed Games
 
-[The Desolate Room](https://zezuel101.github.io/TDRWeb/)  
-[The Desolate Hope](https://zezuel101.github.io/TDHWeb/)  
+[The Desolate Room](https://zezuel101.github.io/TDRWeb/)  <img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/023e0251-2d0c-4202-9cfa-e508651568fe" />
+
+[The Desolate Hope](https://zezuel101.github.io/TDHWeb/)  <img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/1312ad25-94ab-403b-8000-2804405a112f" />
+
   
 <sup> If you hover in the top right corner you can full screen and lower/raise the volume in The Desoalte Room </sup>
 
