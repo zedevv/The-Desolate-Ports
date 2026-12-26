@@ -1,6 +1,8 @@
 # The Desolate Hope and Room HTML5 Ports
 Webports of TDR & TDH respectively.
 
+***NOT OFFICIAL FNAF PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH SCOTT CAWTHON.***
+
 ## Listed Games
 
 [The Desolate Room](https://zezuel101.github.io/TDRWeb/)  
@@ -22,6 +24,10 @@ All the tools and utils I've made specifically able to do this will be listed in
 `patch_runtime.py`: This is a python script I've used to block Clickteam Fusion 2.5 from overwriting `Runtime.js` (by making a backup `Runtime.js.bak` to circumvent overwriting)  
 .MFA Image dumper: (patching images that were slightly screwed up after repair will be your job. I will not be making a tool for that.)  
 gstorex.js: (modified to work in HTML5 exports)
+
+> [!IMPORTANT]
+> put `patch_runtime.py` in your `src` folder next to `Runtime.js`.  
+>  if you are rebuilding the project again in the same directory, `Runtime.js.bak` is the old one, the new .js is the freshly built one, simply delete the fresh one and remove .bak from the old one to revert incase of anything bad happens.
 
 ## Installation instructions
 
