@@ -30,7 +30,6 @@ I've also made a fresh Javascript file named `desolatetweaker.js` to help both a
 
 > [!IMPORTANT]
 > put `patch_runtime.py` in your `src` folder next to `Runtime.js`, then type in cmd in the address bar and type in `python patch_runtime.py Runtime.js`.  
-> the Python script fixes some issues in Runtime.js along with keeping the old one incase you have to revert as a .bak file.  
 
 ## Installation instructions
 
