@@ -10,7 +10,7 @@ Webports of TDR & TDH respectively.
 [The Desolate Hope](https://zezuel101.github.io/TDHWeb/)  <img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/1312ad25-94ab-403b-8000-2804405a112f" />
 
   
-<sup> If you hover in the top right corner you can full screen and lower/raise the volume in The Desoalte Room </sup>
+<sup> If you hover in the top right corner you can full screen and lower/raise the volume in The Desolate Room </sup>
 
 # Documentation and how this came to be  
 I've always wanted to port TDH/TDR to the web browser like how IRV77 did with the FNAF Clickteam Series, I had bought over 2 tools on Steam; Clickteam Fusion 2.5 & Its HTML5 Exporter (valued at 120GBP in total) and encountered an issue, this extension calldd gstorex can't be exported to HTML5.  
