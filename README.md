@@ -25,7 +25,7 @@ I've also made a fresh Javascript file named `desolatetweaker.js` to help both a
 | Tool Name | Usage/Description |
 | ------------- | ------------- |
 | Patch_runtime.py  | Fixes some issues found in Runtime.js after exporting, incase of issues and you want to revert back, the old one is a .bak file.  |
-| MFA Image Checker  | Patches images with a transparency layer before export since CTF 2.5 seperates the transparency layer but runs off the data, having data run off (This also crashes CTF 2.5 during export because the image is a few bytes shorter than what CTF expects.) Runs and is used in your browser. |
+| MFA Image Checker  | Patches images with a transparency layer before export since CTF 2.5 seperates the transparency layer but runs off with the data. (This also crashes CTF 2.5 during export because the image is a few bytes shorter than what CTF expects.) Runs and is used in your browser. |
 | [gstorex.js](https://github.com/zezuel101/CTF-Extensions-Source/tree/main/js)  | CTF extension transpiled to a Javascript file to work with HTML5 Exports, more on the CTF Extensions Source repository. |
 
 > [!IMPORTANT]
