@@ -22,15 +22,15 @@ I've also made a fresh Javascript file named `desolatetweaker.js` to help both a
 <sup> it does result in a stretched image however </sup>
 
 ## Tools  
-All the tools and utils I've made specifically able to do this will be listed in the `tools` folder in `main`.  
-`patch_runtime.py`: This is a python script I've used to block Clickteam Fusion 2.5 from overwriting `Runtime.js` (by making a backup `Runtime.js.bak` to circumvent overwriting) 
-To run this, go to the address bar in the `src` folder where `Runtime.js` is and `patch_runtime.py`, type in cmd then a command prompt window should pop up, then type in `python patch_runtime.py src/Runtime.js` to patch it and stop overwriting (a .bak should appear)  
-.MFA Image dumper: checks your images and fixes them before having incorrect read data/image handling crashes (patching images that were slightly screwed up after repair will be your job. I will not be making a tool for that.)  
-gstorex.js: (modified to work in HTML5 exports)
+| Tool Name | Usage/Description |
+| ------------- | ------------- |
+| Patch_runtime.py  | Fixes some issues found in Runtime.js after exporting, incase of issues and you want to revert back, the old one is a .bak file.  |
+| MFA Image Checker  | Patches images with a transparency layer before export since CTF 2.5 seperates the transparency layer but runs off the data, having data run off (This also crashes CTF 2.5 during export because the image is a few bytes shorter than what CTF expects.) Runs and is used in your browser. |
+| [gstorex.js](https://github.com/zezuel101/CTF-Extensions-Source/tree/main/js)  | CTF extension transpiled to a Javascript file to work with HTML5 Exports, more on the CTF Extensions Source repository. |
 
 > [!IMPORTANT]
-> put `patch_runtime.py` in your `src` folder next to `Runtime.js`.  
->  if you are rebuilding the project again in the same directory, `Runtime.js.bak` is the old one, the new .js is the freshly built one, simply delete the fresh one and remove .bak from the old one to revert incase of anything bad happens.
+> put `patch_runtime.py` in your `src` folder next to `Runtime.js`, then type in cmd in the address bar and type in `python patch_runtime.py Runtime.js`.  
+> the Python script fixes some issues in Runtime.js along with keeping the old one incase you have to revert as a .bak file.  
 
 ## Installation instructions
 
